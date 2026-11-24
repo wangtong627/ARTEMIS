@@ -13,11 +13,11 @@ Tong Wang<sup>1,2</sup>, Siwen Wang<sup>2</sup>, Yaolei Qi<sup>1</sup>, Jinxing 
 Guanyu Yang and Yutong Xie are corresponding authors. Work was done when Tong Wang was visiting MBZUAI.
 
 <p>
-  <a href="https://arxiv.org/abs/2606.20161"><img src="https://img.shields.io/badge/arXiv-2606.20161-b31b1b.svg" alt="arXiv"></a>
-  <a href="#-download-resources"><img src="https://img.shields.io/badge/Resources-OneDrive-blue" alt="Resources"></a>
-  <a href="#-code-status"><img src="https://img.shields.io/badge/Code-Coming_Soon-lightgrey" alt="Code"></a>
-  <a href="#-citation"><img src="https://img.shields.io/badge/BibTeX-Available-green" alt="BibTeX"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Task-Video_Polyp_Segmentation-purple" alt="Task"></a>
+  <a href="https://arxiv.org/abs/2606.20161"><img src="assets/badges/arxiv.svg" alt="arXiv"></a>
+  <a href="#-download-resources"><img src="assets/badges/resources.svg" alt="Resources"></a>
+  <a href="#-code-status"><img src="assets/badges/code.svg" alt="Code"></a>
+  <a href="#-citation"><img src="assets/badges/bibtex.svg" alt="BibTeX"></a>
+  <a href="#"><img src="assets/badges/task.svg" alt="Task"></a>
 </p>
 
 </div>
