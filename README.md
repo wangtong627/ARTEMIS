@@ -14,6 +14,7 @@ Guanyu Yang and Yutong Xie are corresponding authors. Work was done when Tong Wa
 
 <p>
   <a href="https://arxiv.org/abs/2606.20161"><img src="assets/badges/arxiv.svg" alt="arXiv"></a>
+  <a href="paper/ARTEMIS-zh.pdf"><img src="https://img.shields.io/badge/Paper-中文版-c0392b.svg" alt="Chinese PDF"></a>
   <a href="#-download-resources"><img src="assets/badges/resources.svg" alt="Resources"></a>
   <a href="#-code-status"><img src="assets/badges/code.svg" alt="Code"></a>
   <a href="#-citation"><img src="assets/badges/bibtex.svg" alt="BibTeX"></a>
