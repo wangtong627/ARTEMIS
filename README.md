@@ -13,6 +13,7 @@ Tong Wang<sup>1,2</sup>, Siwen Wang<sup>2</sup>, Yaolei Qi<sup>1</sup>, Jinxing 
 Guanyu Yang and Yutong Xie are corresponding authors. Work was done when Tong Wang was visiting MBZUAI.
 
 <p>
+  <a href="https://wangtong627.github.io/ARTEMIS/"><img src="assets/badges/project-page.svg" alt="Project Page"></a>
   <a href="https://arxiv.org/abs/2606.20161"><img src="assets/badges/arxiv.svg" alt="arXiv"></a>
   <a href="paper/ARTEMIS-zh.pdf"><img src="https://img.shields.io/badge/Paper-中文版-c0392b.svg" alt="Chinese PDF"></a>
   <a href="#-download-resources"><img src="assets/badges/resources.svg" alt="Resources"></a>
